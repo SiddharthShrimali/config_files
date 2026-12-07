@@ -1,4 +1,6 @@
+" vim: set filetype=vim:
 set number
+set relativenumber
 set nocompatible
 
 filetype plugin indent on
